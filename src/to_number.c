@@ -1,4 +1,4 @@
-/*
+*
 ** EPITECH PROJECT, 2023
 ** B-BOO-101-LYN-1-1-phoenixd01-elio.pinguet
 ** File description:
@@ -37,29 +37,5 @@ int my_getnbr(char const *str)
     if (nb > 2147483647 || nb < -2147483648)
         return 0;
     return nb * sign;
-}
-
-int to_number(char const *str)
-{
-    char nombre[my_strlen(str)];
-    int nb;
-    int tmp = 0;
-
-    for (int i = 0; str[i] != '\0'; i++){
-        if (str[i - 1] == '-' && str[i] > '0' && str[i] < '9'){
-            nombre[tmp] = str[i - 1];
-            tmp ++;
-            nombre[tmp] = str[i];
-            tmp ++;
-            continue;
-        }
-        if (str[i] > '0' && str[i] < '9'){
-            nombre[tmp] = str[i];
-            tmp++;
-            continue;
-        }
-    }
-    nb = my_getnbr(nombre);
-    return nb;
 }
 
