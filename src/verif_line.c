@@ -12,8 +12,8 @@ int verif_str2(char **av, int nb_break1, int pattern_lenght1)
     int nb_break2 = 0;
     int pattern_lenght2 = 0;
 
-    for (int i = 0;av[2][i] != '\0'; i++){
-        if (av[2][i] != '#' && av[2][i] != '.' && av[2][i] != '@')
+    for (int i = 0; av[2][i] != '\0'; i++){
+        if (av[2][i] != '#' || av[2][i] != '.' || av[2][i] != '@')
             return -1;
         if (av[1][i] == '@' && nb_break2 == 0){
             nb_break2 ++;
@@ -33,8 +33,8 @@ int verif_str(char **av)
     int nb_break2 = 0;
     int pattern_lenght = 0;
 
-    for (int i = 0;av[1][i] != '\0'; i++){
-        if (av[1][i] != '#' && av[1][i] != '.' && av[1][i] != '@')
+    for (int i = 0; av[1][i] != '\0'; i ++){
+        if (av[1][i] != '#' || av[1][i] != '.' || av[1][i] != '@')
             return -1;
         if (av[1][i] == '@' && nb_break1 == 0){
             nb_break1 ++;
