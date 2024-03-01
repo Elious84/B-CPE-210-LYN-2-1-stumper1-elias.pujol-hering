@@ -11,7 +11,6 @@ void my_fractals(int ac, char **av)
 {
     char **bloc = malloc(sizeof(char *) * 100);
     char **bloc2 = malloc(sizeof(char *) * 100);
-    char ***big_bloc = malloc(sizeof(char **) * 20);
     char *str = av[2];
     char *str2 = av[3];
 
@@ -27,15 +26,15 @@ void my_fractals(int ac, char **av)
 
 int error_handler(int ac, char **av)
 {
-    if (ac < 3){
-        write(2,"Missing Parameter\n", 18);
+    if (ac < 3) {
+        write(2, "Missing Parameter\n", 18);
         return -1;
     }
-    if (verif_nbr(av[1]) == -1){
-        write(2,"Parameter not a number\n", 24);
+    if (verif_nbr(av[1]) == -1) {
+        write(2, "Parameter not a number\n", 24);
         return -3;
     }
-    if (verif_str(av) == -1){
+    if (verif_str(av) == -1) {
         write(2, "Non-conform string\n", 19);
         return -2;
     }
