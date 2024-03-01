@@ -28,8 +28,12 @@ void my_fractals(int ac, char **av)
 int error_handler(int ac, char **av)
 {
     if (ac < 3){
-        my_putstr("Missing Parameters\n");
+        write(2,"Missing Parameter\n", 18)
         return -1;
+    }
+    if (verif_nbr(av[1]) == -1){
+        write(2,"Parameter not a number\n", 24)
+        return -3;
     }
     if (verif_str(av) == -1){
         write(2, "Non-conform string\n", 19);
