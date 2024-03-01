@@ -5,9 +5,7 @@
 ** my_putchar.c
 */
 
-#include "../../include/my.h"
-#include <unistd.h>
-#include <stdlib.h>
+#include "my.h"
 
 int my_strlen_deux(char const *str)
 {

@@ -5,7 +5,7 @@
 ** nombre_scient.c
 */
 
-#include "../../include/my.h"
+#include "my.h"
 
 char *my_strcat(char *dest, const char *src)
 {

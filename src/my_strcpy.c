@@ -5,7 +5,7 @@
 ** my_strcmp.c
 */
 
-#include "../../include/my.h"
+#include "my.h"
 
 void my_strcpy(char *dest, const char *src)
 {

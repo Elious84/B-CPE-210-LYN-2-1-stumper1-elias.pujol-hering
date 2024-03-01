@@ -5,6 +5,8 @@
 ** my_strclean
 */
 
+#include "my.h"
+
 void my_strclean2(int *inWord, char *dst, int *j)
 {
     if (*inWord == 1) {

@@ -5,7 +5,7 @@
 ** my_strcmp.c
 */
 
-#include "../../include/my.h"
+#include "my.h"
 
 int my_strcmp(const char *s1, const char *s2)
 {

@@ -5,7 +5,7 @@
 ** my_putchar
 */
 
-#include "../../include/my.h"
+#include "my.h"
 
 char my_putchar(char c)
 {

@@ -5,7 +5,7 @@
 ** my_strcmp_am
 */
 
-#include "../../include/my.h"
+#include "my.h"
 
 int my_strcmp_am(char *s1, char *s2)
 {

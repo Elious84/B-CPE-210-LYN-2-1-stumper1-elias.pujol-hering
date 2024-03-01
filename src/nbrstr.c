@@ -5,7 +5,7 @@
 ** nbrstr
 */
 
-#include "../../include/my.h"
+#include "my.h"
 
 void nbrstr(int nombre, char *chaine)
 {
