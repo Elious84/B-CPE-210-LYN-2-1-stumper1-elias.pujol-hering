@@ -4,6 +4,7 @@
 ** File description:
 ** to_number
 */
+
 #include "my.h"
 
 int verif_nbr(char const *str)
