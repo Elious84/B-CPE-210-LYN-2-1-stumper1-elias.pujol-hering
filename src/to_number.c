@@ -1,8 +1,8 @@
-*
-** EPITECH PROJECT, 2023
-** B-BOO-101-LYN-1-1-phoenixd01-elio.pinguet
+/*
+** EPITECH PROJECT, 2024
+** src/to_number
 ** File description:
-** to_number
+** epitech > 42
 */
 
 #include "my.h"
