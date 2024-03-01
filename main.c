@@ -28,9 +28,9 @@ int error_handler(int ac, char **av)
         write(2,"Missing parameter(s)\n", 23);
         return -1;
     }
-    if (verif_str(av) == -1){
-        write(2, "Non-conform string\n", 19);
-        return -2;
+//    if (verif_str(av) == -1){
+//        write(2, "Non-conform string\n", 19);
+//        return -2;
     }
 
 }
