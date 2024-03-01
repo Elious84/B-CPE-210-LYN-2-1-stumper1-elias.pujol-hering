@@ -37,6 +37,7 @@ void nbrstr(int nombre, char *chaine);
 int my_putstr(char const *str);
 void my_strclean(char *src);
 int my_getnbr(char const *str);
-int verif_nbr(char const str);
+int verif_nbr(char const *str);
+int verif_str(char **av);
 
 #endif /* !MY_H_ */

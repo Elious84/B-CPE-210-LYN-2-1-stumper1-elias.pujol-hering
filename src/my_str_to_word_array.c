@@ -13,7 +13,7 @@
 
 int charact(char letter)
 {
-    if ((letter == ' ') || (letter == ':') || (letter == '=')) {
+    if (letter == '@') {
         return 1;
     } else {
         return 0;
